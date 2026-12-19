@@ -1,0 +1,25 @@
+# Normalize text files to LF
+* text=auto eol=lf
+
+# Python and Jupyter notebooks
+*.py text eol=lf
+*.ipynb text eol=lf
+
+# Configuration files
+*.json text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+
+# Windows scripts
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.zip binary
+*.pkl binary
+*.joblib binary
